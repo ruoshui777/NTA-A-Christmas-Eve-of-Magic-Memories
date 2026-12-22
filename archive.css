@@ -1,0 +1,75 @@
+#world button,#action button{touch-action:manipulation}
+#wing,#spirit,#fly{position:absolute;width:6%;pointer-events:none;filter:drop-shadow(0 0 .65cqw #54bdff)}
+#wing img,#spirit img,#fly img{animation:beat .56s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:perspective(12cqw) rotateY(-8deg) scaleX(.98)}48%{transform:perspective(12cqw) rotateY(42deg) scaleX(.34) rotate(-6deg)}}
+#trail,.spark{position:absolute;inset:0;pointer-events:none;width:100%;height:100%}
+#entrance,#door{position:absolute;left:1%;top:21%;width:29%;height:61%;border-radius:45%}
+#door{left:35%;width:26%;top:42%;height:54%}
+#door:hover,#entrance:hover{background:radial-gradient(ellipse,#ffbd4c30,transparent 70%)}
+#board{position:absolute;left:31%;width:36%;top:7.9%;font: bold 5.2cqw Georgia,serif;letter-spacing:.04em;transform:perspective(65cqw) rotateY(10deg) rotateZ(6deg);color:#efc47b;text-shadow:0 .18cqw #462107,0 -.08cqw #fff1b6,0 0 1cqw #a55c24}
+#hours{position:absolute;top:82%;width:100%;font-size:1.5cqw;letter-spacing:.15em;text-shadow:0 0 .5cqw black,0 0 1cqw black;background:linear-gradient(90deg,transparent,#100905ae,transparent);line-height:3}
+.frame,.portrait{position:absolute;overflow:hidden;background:#081122}
+.frame:hover,.frame.lit,.beckon{animation:gleam 1.6s infinite alternate}
+@keyframes gleam{from{filter:drop-shadow(0 0 .25cqw #e7a748)}to{filter:brightness(1.36) drop-shadow(0 0 1cqw #ffd673)}}
+.frame:hover{box-shadow:inset 0 0 1.5cqw #ffcd6caa}
+.frame img,.portrait img{position:absolute;inset:0;height:100%;object-fit:contain}
+.orbit{position:absolute;inset:0;background:radial-gradient(ellipse,#0b1938,#010b23 75%);pointer-events:none}
+.orbit img{height:auto;top:50%;bottom:auto;transform:translateY(-50%);mask-image:linear-gradient(transparent,#000 5% 95%,transparent)}
+.orbit:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 1.4cqw #0006}
+#sound{z-index:18}
+.orbit svg{position:absolute;inset:0;width:100%;height:100%}
+.orbit path{stroke:#ffdf8b;stroke-width:.6;fill:none;stroke-dasharray:15 120;animation:trace 6s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-270}}
+.orbit circle{animation:star 2s infinite alternate}
+@keyframes star{from{opacity:.13}to{opacity:1;filter:drop-shadow(0 0 2px #ffcf5e)}}
+#veil{position:absolute;inset:0;background:radial-gradient(ellipse,#0d1927d9,#020307f7);animation:fade .65s}
+.portrait{left:34%;width:32%;top:10%;height:76%;box-shadow:0 0 4cqw #5695ca44}
+.shard{position:absolute;inset:0;background:#081324 center/contain no-repeat}
+#memory{position:absolute;left:8%;width:84%;height:74%;top:4%;object-fit:contain;filter:drop-shadow(0 0 2cqw #cf92342b)}
+#caption{position:absolute;top:80%;width:100%;line-height:1.6;font-size:1.55cqw;letter-spacing:.12em;animation:fade 1s;text-shadow:0 2px 5px black}
+#next,#invoke{position:absolute;bottom:3%;left:50%;translate:-50%;font-size:1.25cqw;border-block:1px solid #d7a15585;padding:.38cqw 2cqw;animation:fade .7s}
+#relic{position:absolute;width:25%;left:37.5%;top:19%;filter:drop-shadow(0 0 1.2cqw #efba6144)}
+#relic:enabled:hover,#clock:hover{filter:drop-shadow(0 0 1cqw #fac057bb)}
+#mist{position:absolute;left:18.5%;top:8%;width:64%;aspect-ratio:1;border-radius:50%;overflow:hidden;mix-blend-mode:screen}
+#mist:before{content:'';position:absolute;inset:-20%;background:repeating-conic-gradient(transparent 0deg,#a9cfee99 48deg,transparent 85deg);filter:blur(1.3cqw);animation:swirl 9s linear infinite}
+@keyframes swirl{to{rotate:360deg}}
+#idea{position:absolute;right:10%;width:6%;bottom:4%}
+#lock{position:absolute;left:28%;top:29%;width:44%;padding:2.4cqw 3cqw;border-radius:2cqw;background:linear-gradient(145deg,#422313,#bf8845 20%,#69451f 50%,#362010 80%,#946e35);border:.65cqw ridge #c59952;box-shadow:inset 0 0 2cqw black,0 .8cqw 3cqw black;touch-action:none}
+#drum{overflow:hidden;color:#2b1508;font:bold 4.5cqw Georgia;letter-spacing:.18cqw;background:linear-gradient(#371d08,#ae7941 18%,#ffe6a0 45%,#d3a053 70%,#462613);border:.48cqw inset #97672f;box-shadow:0 0 0 .2cqw #291508;line-height:1.55;cursor:ns-resize}
+#lock button{display:block;width:100%;font-size:2cqw;color:#ffe0a1;line-height:1.7}
+#lock:before,#lock:after{content:'';position:absolute;inset:6% 3% auto;height:.85cqw;background:radial-gradient(circle at .5cqw 50%,#e3bc79,#291404 .44cqw,transparent .46cqw),radial-gradient(circle at calc(100% - .5cqw) 50%,#e3bc79,#291404 .44cqw,transparent .46cqw)}
+#lock:after{top:90%}
+#clock{position:absolute;left:36%;top:5%;width:28%;filter:drop-shadow(0 0 1.2cqw #ffd58533)}
+#clock svg{display:block;width:100%;overflow:visible}
+#clock.small{width:12%;left:84%;top:60%;transition:width .8s,left .8s,top .8s}
+#clock.small:enabled{animation:gleam 1.4s infinite alternate}
+#year{position:absolute;top:78%;width:100%;font:3.6cqw Georgia;color:#f3ca80;letter-spacing:.28em}
+#note{position:absolute;left:42%;width:16%;top:32%;aspect-ratio:1;background:url(assets/parchment.png) center/cover;box-shadow:0 .5cqw 2cqw black}
+#caster{position:absolute;width:24%;left:38%;top:14%;filter:drop-shadow(0 0 .55cqw #a6dffe)}
+#caster i{position:absolute;right:4%;top:5%;width:3%;height:3%;border-radius:50%;background:white;box-shadow:0 0 1cqw .5cqw #85deff,0 0 4cqw 2cqw #4ca5ff99;animation:gleam 1s infinite alternate}
+#spell{position:absolute;inset:0;pointer-events:auto}
+#spell input{position:absolute;top:67%;left:30%;width:40%;color:#d6f4ff;border-color:#83c9ed;background:none;letter-spacing:.05em}
+#spell p{position:absolute;top:76%;width:100%;font-size:1.4cqw}
+#invoke{bottom:7%}
+#spirit{filter:brightness(1.8) drop-shadow(0 0 1cqw #71caff) drop-shadow(0 0 3cqw #3183ff)}
+#testStart{position:absolute;inset:0;margin:auto;width:40%;height:20%}
+#board{top:11%;font-size:4.88cqw;transform:perspective(65cqw) rotateY(9deg) rotateZ(6.3deg)}
+.frame:hover:after,.frame.lit:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 1.5cqw #ffe18485;pointer-events:none}
+.shard:before{content:"";position:absolute;inset:0;background:linear-gradient(var(--angle),transparent 22%,#dfedff35 39%,#def6ff08 47%,transparent 66%)}
+#spirit img{animation-duration:1.24s}
+#invoke{animation:none}
+#clock.small:enabled:after{content:"轻触怀表";display:block;font-size:1.1cqw;color:#ffda91}
+#clock.small:enabled{top:54%}
+#lock{background:repeating-linear-gradient(5deg,#ffffff06 0 1px,#160a030a 1px 3px),linear-gradient(145deg,#422313,#bf8845 20%,#69451f 50%,#362010 80%,#946e35)}
+#lock button{font-size:2.45cqw;line-height:1.4}
+#drum{position:relative}
+#drum:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 48%,#30160099 48.4%,#ffe7a555 48.7%,transparent 49%,transparent 71%,#30160099 71.4%,#ffe7a555 71.7%,transparent 72%);pointer-events:none}
+#caster i{animation:none}
+#action:has(#clock.small) #memory{left:4%;width:78%}
+#lock{pointer-events:auto}
+
+#landing{position:absolute;inset:0;width:100%;height:100%;visibility:hidden;pointer-events:none}
+#climb{position:absolute;left:45%;top:31%;width:43%;height:62%;clip-path:polygon(0 0,24% 0,100% 100%,0 100%)}
+#climb span{position:absolute;bottom:14%;left:12%;width:57%;line-height:2.5;opacity:0;transition:opacity .45s;background:radial-gradient(ellipse,#140d09d9,transparent 71%);text-shadow:0 .1em .25em black}
+#climb:is(:hover,:focus-visible) span{opacity:1}
+#climb:is(:hover,:focus-visible){background:radial-gradient(ellipse at 39% 64%,#ffd78824,transparent 48%)}

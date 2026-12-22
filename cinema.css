@@ -1,0 +1,27 @@
+#seats{background:radial-gradient(ellipse,#ffbb6c28,transparent 70%);animation:pulse 1.9s infinite alternate}
+#seats span{font-size:1.6cqw;letter-spacing:.28em;text-shadow:0 1px 4px black,0 0 .5cqw #d99550}
+#audience{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,#18121ad9,#08040a97 55%,#040308e6 90%),linear-gradient(#060508 12%,transparent 70%),url(assets/scenes/09-cinema-2025.png) 47% 100%/220% auto no-repeat}
+#reverseDate{position:absolute;inset:39% 0 auto;letter-spacing:.15em;color:#edd7a4;font:6cqw Georgia;text-shadow:0 0 2cqw #ec9c4b}
+#audiencePhoto{position:absolute;inset:6% 13% 22%;filter:drop-shadow(0 0 2cqw #cea26344)}
+#audiencePhoto img{height:100%;object-fit:contain;mask-image:radial-gradient(ellipse 73% 76%,black 63%,#000d 82%,transparent)}
+#trio{position:absolute;top:55.1%;left:32%;width:36%;height:25%;overflow:hidden;display:flex;pointer-events:none}
+#trio>div{position:relative;width:33.333%;height:100%;filter:drop-shadow(0 .22cqw .2cqw #160808)}
+.friend{position:absolute;bottom:-1%;width:80%;left:10%;overflow:visible}
+.friend .hand{transform-origin:92px 111px;animation:hello 1.3s ease-in-out infinite alternate;animation-delay:calc(-.4s * var(--i))}
+.friend .blink{transform-origin:60px 60px;animation:blinkEyes 3.4s infinite;animation-delay:calc(-.73s * var(--i))}
+@keyframes hello{from{rotate:-8deg}to{rotate:5deg}}
+@keyframes blinkEyes{0%,90%,97%,100%{scale:1}94%{scale:1 .08}}
+#trio .bloom{position:absolute;width:31%;left:34.5%;top:1%;animation:nod 1.2s infinite ease-in-out alternate;animation-delay:calc(-.42s * var(--i));scale:0}
+@keyframes nod{from{transform:translateY(4%) rotate(-9deg)}to{transform:translateY(-4%) rotate(9deg)}}
+.rose{position:absolute;width:3.72%;translate:-50% -50%;filter:drop-shadow(0 0 .38cqw #ffbd5d)}
+#filmShard{position:absolute;left:44%;top:22%;width:12%;filter:drop-shadow(0 0 1.35cqw #ffb140)}
+.reelLight{animation:reel 1.35s infinite alternate}
+@keyframes reel{0%,47%,90%{opacity:.63}32%,56%,100%{opacity:.91}}
+#screen .spark{z-index:2}
+#reminiscence{position:absolute;inset:0;height:100%;width:100%;pointer-events:none}
+#afterglow{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
+#afterglow i{position:absolute;width:13%;aspect-ratio:1;translate:-50% -50%;background:radial-gradient(#ffb82b55,transparent 67%);animation:fade .8s both}
+#afterglow.complete{background:radial-gradient(ellipse 22% 44% at 50% 52%,#ffba4129,transparent);animation:fade .8s}
+#screen #filmYear{width:19cqw;height:19cqw;display:grid;place-items:center;font:6.5cqw Georgia;letter-spacing:.025em;border:2px solid #e0cea1;border-radius:50%;padding:0}
+#screen #filmYear:after{content:"";position:absolute;inset:4%;border:1px solid #e0cea177;border-radius:50%}
+#audience ~ #caption{text-shadow:0 0 .45cqw #000,0 0 1cqw #000}

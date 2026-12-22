@@ -1,0 +1,10 @@
+﻿NTA: A Christmas Eve of Magic & Memories
+
+请先将压缩包完整解压到本地文件夹。
+双击「启动圣诞网站.cmd」，或用 Microsoft Edge 打开 index.html。按 F11 可进入或退出全屏。
+开场约两秒黑屏是剧情的一部分。字幕可点击加快，背景音乐从使用熄灯器后开始。左下角可静音和恢复声音。
+进入 Memoris 后跟随蓝蝴蝶，点击木楼梯上楼，抵达转角后选择星座画像。
+收到信件后，点一下红色蜡封。等信纸自动抽出并停稳，再点纸面两次，每次等翻折完成。
+
+进度保存在当前浏览器的本地存储中。想继续上次旅程，请使用相同的浏览器和文件路径。
+此版本包含私人照片，请妥善保管。音乐授权信息位于 assets/soundstage/music/LICENSE.txt 和 assets/audio/LICENSE.txt。
